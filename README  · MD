@@ -1,0 +1,38 @@
+# Dyslexia in Adults – Landing Page
+
+SEO landing page for the OllieDx "Dyslexia in Adults" topic.
+
+- **Target keyword:** dyslexia symptoms adults
+- **Theme:** luxury / premium (midnight navy + gold + plum/teal accents), animated
+- **Anchor:** "Go Here" → `https://www.olliedx.com/resources/dyslexia-in-adults` (placed **only** in the 2nd paragraph, nowhere else)
+- **No phone number, no call button**
+
+## Files
+
+| File | Purpose |
+|------|---------|
+| `index.html` | Full page: 1,900+ word article, H1–H3 structure, 4 SVG illustrations, FAQ, JSON-LD (Article + FAQPage) |
+| `robots.txt` | Allows all crawlers, points to sitemap |
+| `sitemap.xml` | Single-URL sitemap |
+| `README.md` | This file |
+
+## Before you upload
+
+Replace `https://YOUR-DOMAIN.com/dyslexia-in-adults/` with your real live URL in:
+
+1. `index.html` → `<link rel="canonical">`, `og:url`, JSON-LD `mainEntityOfPage`
+2. `sitemap.xml` → `<loc>`
+3. `robots.txt` → `Sitemap:` line
+
+## SEO notes
+
+- Keyword in title, meta description, H1, first paragraph, several H2/H3s, image alt/aria-labels and FAQ
+- Semantic HTML: `header`, `nav`, `main`, `article`, `section`, `figure`, `details`
+- FAQ + Article structured data for rich results
+- Images are inline SVG: zero extra requests, instant load, always relevant
+- Fonts fall back to system serif/sans (no external requests); animations respect `prefers-reduced-motion`
+- Mobile responsive, no external dependencies
+
+## Disclaimer
+
+Content is general information, not medical advice.
